@@ -7,14 +7,12 @@
     "48": "icon.png"
   },
   "background": {
-    "service_worker": "background.js",
-    "type": "module"
+    "service_worker": "background.js"
   },
   "content_scripts": [
     {
       "matches": ["*://www.tiktok.com/*"],
-      "js": ["script.js"],
-      "run_at": "document_idle"
+      "js": ["script.js"]
     },
     {
         "matches": ["http://localhost:5173/*"], 
